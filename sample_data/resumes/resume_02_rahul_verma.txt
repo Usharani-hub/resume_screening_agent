@@ -1,0 +1,22 @@
+Rahul Verma
+Machine Learning Engineer
+rahul.verma@email.com
+
+Experience: 4 years in machine learning and backend engineering.
+
+Technical Skills:
+- Python, PyTorch, TensorFlow, scikit-learn
+- SQL, PostgreSQL
+- AWS, GCP, Kubernetes, Docker
+- Deep learning, computer vision, NLP
+
+Work History:
+ML Engineer, DeepVision Labs (2020-Present)
+Built computer vision models for defect detection deployed on AWS.
+Reduced inference latency by 40% through model optimization.
+
+Software Engineer, StartUpX (2019-2020)
+Developed backend APIs in Python/Django, integrated with PostgreSQL.
+
+Education:
+B.Tech in Electronics and Communication, Delhi Technological University, 2019

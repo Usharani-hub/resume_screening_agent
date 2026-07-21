@@ -1,0 +1,15 @@
+Rohan Das
+Junior Software Engineer
+rohan.das@email.com
+
+1 year experience as a software engineer, recent graduate.
+
+Skills: Java, Spring Boot, MySQL, Git, basic Python
+
+Experience:
+Software Engineer, CodeBase Solutions (2023-Present)
+- Built REST APIs in Java Spring Boot
+- Wrote unit tests and fixed bugs in existing codebase
+
+Education:
+B.Tech in Computer Science, IIT Kharagpur, 2023

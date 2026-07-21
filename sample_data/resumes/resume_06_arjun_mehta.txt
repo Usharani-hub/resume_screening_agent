@@ -1,0 +1,16 @@
+Arjun Mehta
+Data Analyst
+arjun.mehta@email.com
+
+2 years of experience in data analysis and reporting.
+
+Skills: SQL, Excel, Python (pandas basics), matplotlib, basic statistics
+
+Experience:
+Data Analyst, LogiChain Pvt Ltd (2022-Present)
+- Wrote SQL queries to analyze logistics data
+- Created charts in matplotlib and Excel for weekly reports
+- Assisted a data scientist with data cleaning for a churn prediction project
+
+Education:
+B.Sc. in Statistics, Pune University, 2022

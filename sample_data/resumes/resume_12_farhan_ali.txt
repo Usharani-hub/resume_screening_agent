@@ -1,0 +1,15 @@
+Farhan Ali
+IT Support Specialist
+farhan.ali@email.com
+
+5 years of experience in IT support and systems administration.
+
+Skills: Windows Server, networking, ticketing systems, basic SQL, hardware troubleshooting
+
+Experience:
+IT Support Specialist, GlobalCorp (2019-Present)
+- Resolved 50+ tickets weekly via internal ticketing system
+- Managed on-prem server infrastructure
+
+Education:
+Diploma in Information Technology, Jain University, 2019

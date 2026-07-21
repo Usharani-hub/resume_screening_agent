@@ -1,0 +1,17 @@
+Divya Nair
+Data Scientist
+divya.nair@email.com
+
+3 years of experience as a data scientist in the e-commerce industry.
+
+Skills: Python, pandas, numpy, scikit-learn, SQL, seaborn, matplotlib, basic AWS,
+A/B testing, statistical modeling
+
+Experience:
+Data Scientist, ShopEasy (2022-Present)
+- Built recommendation and churn prediction models using scikit-learn
+- Ran A/B tests on product recommendations, improving conversion by 8%
+- Presented monthly model performance reviews to product managers
+
+Education:
+B.Tech in Computer Science, NIT Surathkal, 2021

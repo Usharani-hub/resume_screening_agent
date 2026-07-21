@@ -1,0 +1,17 @@
+Ananya Iyer
+Business Analyst
+ananya.iyer@email.com
+
+Profile: Business analyst with 3 years experience in reporting and dashboarding,
+transitioning towards data science.
+
+Skills: Excel, SQL, Power BI, basic Python, statistics fundamentals
+
+Experience:
+Business Analyst, RetailCo (2021-Present) - 3 years
+- Built weekly sales dashboards in Power BI
+- Wrote SQL queries to extract and summarize data for leadership
+- Took an online course in Python for Data Analysis (pandas, numpy)
+
+Education:
+Bachelor of Commerce, Mumbai University, 2020

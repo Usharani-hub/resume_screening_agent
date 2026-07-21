@@ -1,0 +1,22 @@
+Meera Pillai
+Data Science Manager
+meera.pillai@email.com
+
+10 years of experience, last 6 in data science leadership roles.
+
+Skills: Python, R, SQL, scikit-learn, TensorFlow, statistical modeling, MLOps,
+AWS, GCP, team leadership, stakeholder communication, Power BI, Tableau
+
+Experience:
+Head of Data Science, InsureTech Solutions (2019-Present)
+- Lead a team of 8 building underwriting and fraud detection models
+- Own the ML platform strategy including deployment and monitoring (MLOps)
+- Regularly present strategy and results to C-suite executives
+
+Senior Data Scientist, RetailAnalytics Co (2015-2019)
+- Built demand forecasting models using Python and statistical methods
+- Migrated reporting from Excel to Power BI dashboards
+
+Education:
+M.S. in Operations Research, IIT Delhi, 2014
+B.Tech in Industrial Engineering, IIT Delhi, 2012

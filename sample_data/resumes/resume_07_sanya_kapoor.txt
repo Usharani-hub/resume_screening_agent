@@ -1,0 +1,22 @@
+Sanya Kapoor, PhD
+Applied Scientist
+sanya.kapoor@email.com
+
+PhD in Machine Learning with 6 years combined research and industry experience.
+
+Skills: Python, PyTorch, TensorFlow, NLP (transformers, BERT), scikit-learn,
+SQL, AWS, experiment design, technical writing, presenting to stakeholders
+
+Experience:
+Applied Scientist, LangAI (2021-Present)
+- Built and fine-tuned transformer-based NLP models for document classification
+- Deployed models to production using AWS and Docker
+- Presented research findings at internal and external conferences
+
+PhD Researcher, IISc Bangalore (2017-2021)
+- Published 5 papers on deep learning for NLP
+- Built statistical models and ran large-scale experiments in Python
+
+Education:
+PhD in Computer Science (Machine Learning), IISc Bangalore, 2021
+B.Tech in Computer Science, NIT Trichy, 2016

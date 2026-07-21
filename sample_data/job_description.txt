@@ -1,0 +1,30 @@
+Job Title: Data Scientist (Mid-Level)
+
+About the Role:
+We are looking for a Data Scientist to join our analytics team. The ideal candidate
+will design and build machine learning models, analyze large datasets, and communicate
+insights to stakeholders.
+
+Required Skills:
+- Python programming (pandas, numpy, scikit-learn)
+- Machine learning and statistical modeling
+- SQL and relational databases
+- Data visualization (matplotlib, seaborn, Tableau, or Power BI)
+- Experience with model deployment or MLOps is a plus
+
+Required Experience:
+- 3+ years of experience in data science, machine learning, or a related field
+- Bachelor's or Master's degree in Computer Science, Statistics, Mathematics,
+  or a related quantitative field
+
+Nice to Have:
+- Experience with deep learning frameworks (TensorFlow, PyTorch)
+- Cloud platforms (AWS, GCP, Azure)
+- NLP or computer vision experience
+- Strong communication skills and experience presenting to non-technical stakeholders
+
+Responsibilities:
+- Build and validate predictive models
+- Clean and preprocess large, messy datasets
+- Collaborate with engineering to deploy models to production
+- Present findings and recommendations to leadership

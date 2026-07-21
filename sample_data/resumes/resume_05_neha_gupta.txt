@@ -1,0 +1,18 @@
+Neha Gupta
+Frontend Developer
+neha.gupta@email.com
+
+Summary: Frontend developer with 4 years experience building React applications.
+
+Skills: JavaScript, React, TypeScript, HTML/CSS, Redux, REST APIs, Git
+
+Experience:
+Frontend Developer, WebWorks Inc (2020-Present)
+- Built customer-facing React dashboards
+- Improved page load time by 30%
+
+Junior Developer, PixelSoft (2019-2020)
+- Maintained legacy jQuery codebase, migrated to React
+
+Education:
+B.Tech in Information Technology, Anna University, 2019

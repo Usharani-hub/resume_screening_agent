@@ -1,0 +1,24 @@
+Priya Sharma
+Data Scientist | priya.sharma@email.com | +91-9876543210
+
+Summary:
+Data Scientist with 5 years of experience building machine learning models and
+deploying them to production. Strong background in Python, statistical modeling,
+and stakeholder communication.
+
+Skills: Python, pandas, numpy, scikit-learn, SQL, TensorFlow, PyTorch, Tableau,
+AWS, Docker, MLOps, statistical modeling, A/B testing
+
+Experience:
+Senior Data Scientist, Acme Analytics (2021-Present) - 3 years
+- Built and deployed 6 production ML models using scikit-learn and TensorFlow
+- Designed A/B testing framework used company-wide
+- Presented quarterly insights to executive leadership
+
+Data Scientist, Beta Corp (2019-2021) - 2 years
+- Cleaned and preprocessed large datasets (10M+ rows) using pandas and SQL
+- Built dashboards in Tableau for business stakeholders
+
+Education:
+Master of Science in Computer Science, IIT Bombay, 2019
+Bachelor of Technology in Computer Science, VIT, 2017

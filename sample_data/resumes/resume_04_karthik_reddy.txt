@@ -1,0 +1,23 @@
+Karthik Reddy
+Senior Data Scientist
+karthik.reddy@email.com | linkedin.com/in/karthikreddy
+
+7+ years of experience delivering machine learning solutions across fintech and
+healthcare domains.
+
+Core Skills: Python, R, scikit-learn, XGBoost, SQL, Spark, AWS SageMaker,
+statistical modeling, experiment design, Tableau, communication & stakeholder mgmt
+
+Professional Experience:
+Lead Data Scientist, FinHealth Analytics (2020-Present)
+- Led a team of 4 data scientists building credit risk models
+- Deployed models via AWS SageMaker with automated retraining pipelines
+- Regularly presented model performance and business impact to VP-level stakeholders
+
+Data Scientist, MedTech Insights (2017-2020)
+- Built predictive models for patient readmission risk using Python and scikit-learn
+- Cleaned and merged data from multiple hospital systems using SQL and Spark
+
+Education:
+M.S. in Statistics, Indian Statistical Institute, 2017
+B.Sc. in Mathematics, University of Hyderabad, 2015
